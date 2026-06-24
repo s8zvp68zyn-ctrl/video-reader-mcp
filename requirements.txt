@@ -1,0 +1,12 @@
+# Core MCP server framework
+mcp>=1.2.0
+
+# Download + metadata engine for YouTube, TikTok, Douyin, Facebook, Instagram
+yt-dlp>=2024.10.0
+
+# Fast YouTube caption fetching
+youtube-transcript-api>=0.6.2
+
+# OPTIONAL — speech-to-text fallback when a video has no captions.
+# Comment out if you don't need it (it pulls in heavier deps + a model download).
+faster-whisper>=1.0.0

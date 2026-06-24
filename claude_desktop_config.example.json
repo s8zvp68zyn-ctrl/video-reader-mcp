@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "video-reader": {
+      "command": "/ABSOLUTE/PATH/TO/video-reader-mcp/.venv/bin/python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/video-reader-mcp/server.py"
+      ],
+      "env": {
+        "VIDEO_READER_COOKIES_FILE": "/ABSOLUTE/PATH/TO/video-reader-mcp/cookies.txt",
+        "VIDEO_READER_WHISPER_MODEL": "base",
+        "VIDEO_READER_DOWNLOAD_DIR": "/ABSOLUTE/PATH/TO/your/download/folder"
+      }
+    }
+  }
+}

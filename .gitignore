@@ -1,0 +1,30 @@
+# ─── SECRETS — never commit these ───────────────────────────────
+# Your exported browser cookies = your live login sessions. Keep private.
+cookies.txt
+*.cookies
+*cookies*.txt
+# Your personal Claude Desktop config (has absolute paths / account id)
+claude_desktop_config.json
+
+# ─── Python ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ─── Tool output / scratch ──────────────────────────────────────
+test_frame_*.jpg
+downloads/
+*.mp4
+*.webm
+*.m4a
+*.part
+
+# ─── OS / editor ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
