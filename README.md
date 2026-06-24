@@ -55,7 +55,7 @@ and the CDN play URL — then streams that directly for frames/transcript.
 ### 2. Get the code and install dependencies
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/video-reader-mcp.git
+git clone https://github.com/s8zvp68zyn-ctrl/video-reader-mcp.git
 cd video-reader-mcp
 python3 -m venv .venv
 # macOS / Linux:
